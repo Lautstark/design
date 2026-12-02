@@ -1,3 +1,9 @@
+## [1.44.0](https://github.com/Lautstark/design/compare/v1.43.0...v1.44.0) (2026-12-02)
+
+### Features
+
+* **components:** .notice.access, the folder-access warning on a product's main screen ([7860de6](https://github.com/Lautstark/design/commit/7860de61f5fc0cd6851a5285dd2c4de78fc0a711))
+
 ## [1.43.0](https://github.com/Lautstark/design/compare/v1.42.0...v1.43.0) (2026-10-31)
 
 ### Features
