@@ -505,6 +505,33 @@
    would have nowhere legible to go. */
 .notice > .btn.quiet:hover:not(:disabled) { background: var(--surface-3); }
 
+/*
+ * A folder the browser has taken access to, said on the page itself.
+ *
+ * conventions.md §3.7 is the rule and `@lautstark/sicherung/svelte/FolderAccess`
+ * is the one module that emits this. Until 2026-12-02 the warning lived only
+ * inside the settings sheet, beside the panel for each folder — so after a
+ * reload a household saw last week's board and no pictures, and the one
+ * sentence that said why sat behind the gear. Somebody reloaded five times and
+ * never found it. On the page it is a `.notice.bad` like the panel's, with
+ * the sentences in a column and one button beside them.
+ *
+ *   <div class="notice bad access">
+ *     <div class="access__says"><b>…</b><span>…</span><span class="access__hint">…</span></div>
+ *     <button class="btn sm primary">Zugriff erlauben</button>
+ *   </div>
+ *
+ * It wraps, because the sentences run to three lines and this sits on a phone
+ * too: below roughly 16em of room beside it, the button goes under the text
+ * rather than squeezing it to a word a line. `center` rather than the
+ * `flex-start` above, since the button stands beside a paragraph, not a line
+ * it dismisses. The hint is the one sentence about the browser's own dialog,
+ * set apart because it is about what to press *there*, after the button here.
+ */
+.notice.access { flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.access__says { flex: 1 1 16em; min-width: 0; display: grid; gap: 4px; }
+.access__hint { font-size: 13px; }
+
 .toast {
   display: inline-block;
   background: var(--text); color: var(--bg);
