@@ -807,6 +807,22 @@ Both packages carry a test that anything needing attention also offers something
 to press. A panel that says something is wrong and hands nobody a button is the
 failure the pair exists to make impossible.
 
+**And it is said on the page, not only in settings** (2026-12-02). The warning
+above lived inside the settings sheet, beside each folder's panel. After a
+reload one household saw an old board and no pictures, reloaded several times,
+and never found the sentence that said why: it was behind the gear. So every
+product also mounts `@lautstark/sicherung/svelte/FolderAccess` on its main
+screen. It reads one *gate* per folder — `ablageGate()` from sicherung for the
+data, `metacomGate()` from bildquelle for the symbols — and draws nothing while
+none of them waits. While one does, it draws `.notice.bad.access` with the
+three sentences above and one button, and that one press asks the browser for
+**every** waiting folder at once: the requests are all started inside the
+click, because each needs the gesture and a second click is the thing nobody
+finds. It also names the browser's own choice to make, „Bei jedem Besuch
+zulassen“, because that is what stops the question coming back. After a grant
+the product pulls from the folder and redraws, so what is on screen is the
+folder's newest state rather than the copy that was showing.
+
 ### 3.8 What the page reports, it reports out loud
 
 A live region is `role="status"` — which is `aria-live="polite"` — and it is
